@@ -28,6 +28,7 @@ Each new skill gets its own top-level folder named after the skill, in lowercase
 ## Using a skill
 
 **Claude Code**
+
 Copy the skill folder into your personal skills directory (available in every project), or into a project's `.claude/skills/` folder (available only there):
 
 ```
@@ -35,7 +36,12 @@ cp -r pygirls-slides ~/.claude/skills/
 ```
 
 **Claude.ai**
+
 Zip the skill folder so that `SKILL.md` sits at the top level of the zip, then upload it in Claude's skills settings. Skills can also be shared as a `.skill` file, which is the same zip.
+
+```
+zip -r pygirls-slides.skill pygirls-slides -x "*.DS_Store" "*/__pycache__/*" "*/evals/*"
+```
 
 Start a new chat after installing. Claude loads a skill when your request matches its description, for example "make a PyGirls outreach deck for a partner". You can also ask for it by name.
 
