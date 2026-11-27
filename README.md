@@ -7,7 +7,7 @@ A private collection of custom [Agent Skills](https://docs.claude.com/en/docs/ag
 | Skill | What it does |
 |---|---|
 | [`pygirls-slides`](pygirls-slides/) | Builds, edits and reviews PowerPoint decks for PyGirls using the official template, logos and robot mascots. Covers outreach, onboarding, role deep-dive and parent how-to decks. |
-| `avaloq-slides` | Planned. |
+| `tbd next skill` | Planned. |
 
 ## Repository layout
 
